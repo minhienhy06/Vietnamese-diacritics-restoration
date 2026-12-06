@@ -1,0 +1,4 @@
+*
+!.gitignore
+!vietnamese_diacritics_restoration.ipynb
+!normalize_vdr.py

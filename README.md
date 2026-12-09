@@ -48,4 +48,5 @@
 python normalize_vdr.py
 ```
 
-Script in ra số cặp câu đã tạo, số dòng bị bỏ qua do lệch độ dài, kích thước vocab và độ dài câu lớn nhất.
+Script in ra số cặp câu đã tạo, số dòng bị bỏ qua do lệch độ dài, kích thước vocab và độ dài câu lớn nhất!
+
